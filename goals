@@ -1,0 +1,6 @@
+Objectifs: Créer une application simple qui permet d'entrer des données
+directement depuis le terminal pour faire des rapports détaillés sur les repas
+quotidien, incluant des calculs automatisés, des graphiques de comparaison etc.
+Apprentissage: Savoir utiliser les fichiers JSON. Apprendre C11, la programmation
+orientée objet, generic etc, la documentation dyoxigen + numerical C.
+S'inspirer des applications de Food tracker.
